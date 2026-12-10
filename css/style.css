@@ -250,6 +250,115 @@ body.is-ready .scroll-cue { opacity: 1; }
 /* ───────── 他是谁 ───────── */
 .chapter--who .prose { max-width: 620px; }
 
+/* 微信朋友圈记忆 */
+.moment {
+  margin-top: clamp(72px, 10vh, 110px);
+  display: grid; grid-template-columns: minmax(240px, 340px) minmax(0, 1fr);
+  gap: clamp(32px, 5vw, 72px); align-items: center;
+}
+.moment__photo {
+  margin: 0; position: relative;
+  border: 1px solid rgba(217,164,92,.22);
+  background: #0d0d10; padding: 10px;
+  box-shadow: 0 30px 80px rgba(0,0,0,.65);
+}
+.moment__photo img { width: 100%; height: auto; display: block; filter: brightness(.92) contrast(1.03); }
+.moment__date { font-size: 13px; letter-spacing: .26em; color: var(--amber); margin-bottom: 16px; }
+.moment__desc { font-size: 16px; color: var(--paper-2); line-height: 2; margin-bottom: 28px; }
+.moment__poem {
+  font-size: clamp(21px, 2.5vw, 29px); line-height: 2.05; letter-spacing: .12em;
+  color: #fff;
+  padding-inline-start: clamp(18px, 2.5vw, 30px);
+  border-inline-start: 2px solid var(--amber);
+  margin-bottom: 28px;
+  text-shadow: 0 0 40px rgba(217,164,92,.14);
+}
+.moment__note { font-size: 15px; color: var(--ash); line-height: 1.95; }
+
+/* 粒子纷飞切入纪念肖像 */
+.morph {
+  margin-top: clamp(90px, 13vh, 150px);
+  display: flex; flex-direction: column; align-items: center;
+}
+.morph__stage {
+  position: relative;
+  width: min(460px, 88vw); aspect-ratio: 4 / 5;
+  background: #060607;
+  overflow: visible;
+  display: grid; place-items: center;
+}
+.morph__stage::before {
+  content: ""; position: absolute; inset: -16%;
+  background: radial-gradient(circle, rgba(217,164,92,.12), transparent 64%);
+  pointer-events: none;
+}
+.morph__canvas {
+  position: absolute; left: -24%; top: -18%; width: 148%; height: 136%;
+  pointer-events: none; z-index: 3;
+}
+.morph__img {
+  position: absolute; inset: 0; width: 100%; height: 100%;
+  object-fit: cover; border: 1px solid rgba(235,229,217,.12);
+  box-shadow: 0 32px 90px rgba(0,0,0,.78);
+  transition: opacity 1.1s ease;
+}
+.morph__img--a { z-index: 1; opacity: 1; }
+.morph__img--b { z-index: 2; opacity: 0; object-fit: contain; background: #000; border-color: rgba(217,164,92,.22); }
+.morph.is-dissolving .morph__img--a { opacity: 0; }
+.morph.is-done .morph__img--a { opacity: 0; }
+.morph.is-done .morph__img--b { opacity: 1; }
+.morph__replay {
+  position: relative; z-index: 4; margin-top: 26px;
+  background: none; border: 1px solid var(--line); border-radius: 99px;
+  color: var(--ash); font: inherit; font-size: 12px; letter-spacing: .2em;
+  padding: 6px 18px; cursor: pointer;
+  transition: color .35s, border-color .35s;
+}
+.morph__replay:hover { color: var(--paper); border-color: rgba(217,164,92,.5); }
+
+/* 追问：最新动态 + 起诉书 */
+.chapter--justice { max-width: 1120px; }
+.justice__asof { font-size: 13px; letter-spacing: .22em; color: var(--amber); margin-bottom: 16px; }
+.justice__intro { max-width: 780px; font-size: 17px; color: var(--paper-2); line-height: 2; margin-bottom: 44px; }
+.case-grid { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(260px, 0.85fr); gap: clamp(24px, 4vw, 44px); align-items: start; }
+.facts__gap { margin-top: 22px; padding-top: 18px; border-top: 1px solid var(--line); font-size: 15px; color: var(--paper); line-height: 1.95; }
+.doc-card { margin: 0; }
+.doc-card__btn {
+  position: relative; display: block; width: 100%; padding: 0; border: 1px solid var(--line);
+  background: #141418; cursor: zoom-in; overflow: hidden;
+  transition: border-color .4s, transform .4s var(--ease);
+}
+.doc-card__btn:hover { border-color: rgba(217,164,92,.55); transform: translateY(-2px); }
+.doc-card__btn img { width: 100%; height: auto; display: block; filter: brightness(.92); transition: filter .4s; }
+.doc-card__btn:hover img { filter: brightness(1); }
+.doc-card__zoom {
+  position: absolute; left: 0; right: 0; bottom: 0;
+  padding: 28px 14px 12px;
+  background: linear-gradient(to bottom, transparent, rgba(5,5,6,.88));
+  font-size: 12px; letter-spacing: .16em; color: var(--amber); text-align: center;
+}
+.doc-card__cap { margin-top: 12px; font-size: 13px; color: var(--ash); line-height: 1.85; }
+
+/* 伦敦线下悼念提示 */
+.gathering {
+  max-width: 880px; margin: clamp(56px, 8vh, 88px) auto 0;
+  padding: clamp(26px, 4vw, 40px) clamp(22px, 4vw, 44px);
+  text-align: center;
+  border: 1px solid rgba(217,164,92,.38);
+  background: radial-gradient(ellipse at 50% 0%, rgba(217,164,92,.12), rgba(14,14,17,.85) 70%);
+}
+.gathering__eyebrow { font-size: 12px; letter-spacing: .45em; color: var(--amber); margin-bottom: 12px; }
+.gathering__title { font-size: clamp(19px, 2.3vw, 25px); font-weight: 500; color: #fff; letter-spacing: .08em; line-height: 1.6; text-wrap: balance; }
+.gathering__sub { font-size: 16px; color: var(--paper-2); letter-spacing: .24em; margin-top: 10px; }
+
+/* 图片灯箱 */
+.lightbox { position: fixed; inset: 0; z-index: 96; display: grid; place-items: center; padding: 28px; }
+.lightbox[hidden] { display: none; }
+.lightbox__backdrop { position: absolute; inset: 0; background: rgba(4,4,6,.92); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); }
+.lightbox__img { position: relative; z-index: 2; max-width: min(94vw, 960px); max-height: 90vh; object-fit: contain; box-shadow: 0 24px 80px rgba(0,0,0,.85); }
+.lightbox__close { position: fixed; right: 22px; top: 16px; z-index: 3; background: none; border: 0; color: var(--paper-2); font-size: 36px; line-height: 1; padding: 8px 12px; cursor: pointer; }
+.lightbox__close:hover { color: #fff; }
+
 /* ───────── 那个夜晚：地铁线 ───────── */
 .line { list-style: none; position: relative; padding-left: 8px; }
 .line::before {
@@ -877,6 +986,8 @@ html.lang-ar .hero__name { font-family: "Noto Serif SC", serif; }
   .bridge__grid { grid-template-columns: repeat(2, 1fr); }
   .help { grid-template-columns: repeat(2, 1fr); }
   .why { grid-template-columns: 1fr; }
+  .case-grid { grid-template-columns: 1fr; }
+  .doc-card { max-width: 440px; }
   .row { grid-template-columns: 64px 10px minmax(0, 1fr) auto; gap: 6px 14px; }
   .row__place, .row__out { grid-column: 3; }
   .row .chip { grid-column: 4; grid-row: 1; justify-self: end; }
@@ -892,6 +1003,10 @@ html.lang-ar .hero__name { font-family: "Noto Serif SC", serif; }
   .hero__meta { letter-spacing: .2em; font-size: 14px; }
   .hero__dates { flex-wrap: wrap; gap: 10px; }
   .absurd { grid-template-columns: 1fr; }
+  .moment { grid-template-columns: 1fr; }
+  .moment__photo { max-width: 300px; margin: 0 auto; }
+  .morph__canvas { left: -12%; top: -12%; width: 124%; height: 124%; }
+  .gathering { margin-left: 20px; margin-right: 20px; }
   .absurd__flower { max-width: 260px; margin: 0 auto; }
   .absurd__photo { max-width: 340px; margin: 0 auto; }
   .stats { grid-template-columns: 1fr; gap: 40px; }

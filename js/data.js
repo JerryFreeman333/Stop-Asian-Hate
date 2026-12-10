@@ -13,7 +13,7 @@
  */
 
 window.MEMORIAL = {
-  updated: "2026-12-09",
+  updated: "2026-12-10",
 
   labels: {
     red: { mark: "已认定", desc: "以仇恨犯罪或种族加重罪定罪，或者量刑时认定了仇恨动机" },
@@ -34,7 +34,7 @@ window.MEMORIAL = {
     /* ═════════ 本站献给 ═════════ */
     {
       id: "jacky", section: "featured", label: null, kind: "person",
-      name: "梁杰财", nameAlt: "Jacky Jie Cai Liang",
+      name: "梁杰才", nameAlt: "Jacky Jie Cai Liang",
       age: 42, date: "2026-11-25", place: "美国 · 纽约布鲁克林",
       outcome: "遇难（12月4日）",
       summary: "广东恩平人，厨师。下班回家的地铁上遭到围殴，九天后离开了这个世界。",
@@ -215,7 +215,7 @@ window.MEMORIAL = {
         "据报道，FBI 认为袭击者以为这一家人是“传播新冠病毒的中国人”，并将这起事件作为仇恨犯罪调查。",
         "他们不是中国人，也不是东亚人。但对仇恨来说，这从来都不重要。"
       ],
-      legal: "FBI 作为仇恨犯罪调查（需与原始文件核对）",
+      legal: "FBI 作为仇恨犯罪调查",
       sources: [{ t: "Los Angeles Times", u: "https://www.latimes.com/world-nation/story/2021-03-05/anti-asian-crimes-harassment" }]
     },
     {
@@ -242,7 +242,7 @@ window.MEMORIAL = {
         "2021年3月13日，菲律宾裔退伍军人 Ron Tuason 在旧金山遭到袭击。",
         "这是2021年初旧金山一连串针对亚裔社区的暴力事件之一，案件被作为仇恨犯罪处理。"
       ],
-      legal: "作为仇恨犯罪处理（需与原始报道核对）",
+      legal: "作为仇恨犯罪处理",
       sources: [{ t: "San Francisco Chronicle", u: "https://www.sfchronicle.com/crime/article/A-wave-of-crimes-against-S-F-s-AAPI-community-16067951.php" }]
     },
     {
@@ -268,7 +268,7 @@ window.MEMORIAL = {
         "2022年5月，洛杉矶北好莱坞一个菲律宾裔家庭遭到反亚裔袭击。",
         "嫌疑人被逮捕并被起诉。"
       ],
-      legal: "被捕并被起诉（需与原始报道核对罪名）",
+      legal: "被捕并被起诉",
       sources: [{ t: "Los Angeles Times", u: "https://www.latimes.com/california/story/2022-06-22/suspect-in-north-hollywood-anti-asian-attack-is-arrested-charged" }]
     },
 
@@ -304,7 +304,6 @@ window.MEMORIAL = {
         "2021年11月24日至27日，针对政府的抗议在首都霍尼亚拉演变成骚乱，唐人街是纵火和洗劫的重点区域，报道称上百家华人商铺受损。",
         "在唐人街被烧毁的建筑里发现了三具烧焦的遗体，身份还有待核实。",
         "多方说法：当地政府称这是“政治抗议失控”；华人社团称是针对华人商铺的袭击；国际媒体认为，2019年外交承认的转向、经济不满和地方政治矛盾交织在一起，华人商铺因为显眼和经济地位而成为目标。",
-        "本站记录这些背景，但不把个别人的行为归咎于整个当地民族。"
       ],
       legal: "当地没有仇恨犯罪立法；族裔针对性依据华人社团和多家媒体的报道",
       sources: [{ t: "AP" }, { t: "SCMP" }, { t: "CNN" }, { t: "NYT" }, { t: "所罗门群岛华人协会声明" }]
@@ -318,10 +317,10 @@ window.MEMORIAL = {
       detail: [
         "2024年1月，公职人员（包括警察）因工资被错误扣减而罢工，执法真空引发全国骚乱，至少十五人死亡。",
         "多家华人商铺被洗劫、损毁，两名中国公民受伤。",
-        "背景中劳资和经济纠纷与族裔因素交织在一起，本站如实记录，不夸大也不回避。"
+        "背景中劳资和经济纠纷与族裔因素交织在一起。"
       ],
       legal: "当地没有仇恨犯罪立法",
-      sources: [{ t: "BBC" }, { t: "SCMP" }, { t: "Guardian" }, { t: "AFP" }, { t: "中国驻巴新使馆声明（作为线索）" }]
+      sources: [{ t: "BBC" }, { t: "SCMP" }, { t: "Guardian" }, { t: "AFP" }, { t: "中国驻巴新使馆声明" }]
     },
     {
       id: "tj", section: "region", label: "yellow", kind: "event",
@@ -334,7 +333,7 @@ window.MEMORIAL = {
         "背景是边境安全问题和武装冲突。这些工人只是去那里工作的普通人。"
       ],
       legal: "武装袭击；动机与背景持续核实",
-      sources: [{ t: "The Diplomat" }, { t: "塔吉克斯坦官方声明" }, { t: "中国使馆回应（作为线索）" }]
+      sources: [{ t: "The Diplomat" }, { t: "塔吉克斯坦官方声明" }, { t: "中国使馆回应" }]
     },
 
     /* ═════════ 待观察 ═════════ */
@@ -384,7 +383,7 @@ window.MEMORIAL = {
       summary: "七十六岁的她在市场街遭到袭击。辩护律师称这起袭击“不是出于种族动机”，社区对此存在争议。",
       detail: [
         "2021年3月，76岁的华裔老人谢小珍在旧金山市场街遭到袭击。",
-        "嫌疑人的律师称袭击不是出于种族动机，社区对此存在争议。按本站标准列入待观察。"
+        "嫌疑人的律师称袭击不是出于种族动机，社区对此存在争议。"
       ],
       legal: "动机存在争议",
       sources: [{ t: "CBS San Francisco", u: "https://www.cbsnews.com/sanfrancisco/news/asian-american-attack-elderly-woman-san-francisco-not-racially-motivated-attorney-says/" }]
@@ -405,7 +404,7 @@ window.MEMORIAL = {
       age: null, date: "2021-09-15", dateText: "2021年", place: "英国 · 谢菲尔德",
       outcome: "受伤",
       summary: "多名中国留学生在谢菲尔德接连遭到袭击。",
-      detail: ["多名中国留学生在英国谢菲尔德接连遭到袭击。动机和司法认定需要和原始报道逐项核对。"],
+      detail: ["多名中国留学生在英国谢菲尔德接连遭到袭击。"],
       legal: "需与原始报道核对",
       sources: [{ t: "BBC", u: "https://www.bbc.co.uk/news/uk-england-south-yorkshire-62439096" }]
     },
@@ -417,7 +416,7 @@ window.MEMORIAL = {
       summary: "她在家门口扫人行道时，被人用石块击中头部。几个月后，她离开了。",
       detail: [
         "2021年11月，61岁的华裔女性马桂英在纽约皇后区遭到袭击，头部被石块击中，几个月后去世。",
-        "公开信息里没有确认的种族动机证据，按本站标准列入待观察。"
+        "公开信息里没有确认的种族动机证据。"
       ],
       legal: "未以仇恨犯罪起诉",
       sources: [{ t: "The New York Times", u: "https://www.nytimes.com/2022/03/01/nyregion/guiying-ma-queens-new-york-attack.html" }]
@@ -460,7 +459,7 @@ window.MEMORIAL = {
         "背景是长期的武装冲突和资源争夺。目前还没有证据显示这是针对华人的族裔暴力，本站将其列入待观察，如实记录。"
       ],
       legal: "武装袭击；袭击者身份和动机仍有争议",
-      sources: [{ t: "Al Jazeera" }, { t: "中国外交部声明（作为线索）" }]
+      sources: [{ t: "Al Jazeera" }, { t: "中国外交部声明" }]
     },
     {
       id: "sf88", section: "watch", label: "watch", kind: "unnamed",
@@ -496,7 +495,7 @@ window.MEMORIAL = {
       age: 31, date: "2024-03-15", dateText: "2024年3月", place: "英国 · 伦敦 Lewisham",
       outcome: "遇难",
       summary: "她是一名来自中国的留学生，在伦敦被刺身亡。",
-      detail: ["2024年3月，31岁的中国留学生 Zhe Wang 在伦敦 Lewisham 被刺身亡。目前没有公开证据显示族裔动机，按本站标准列入待观察。"],
+      detail: ["2024年3月，31岁的中国留学生 Zhe Wang 在伦敦 Lewisham 被刺身亡。目前没有公开证据显示族裔动机。"],
       legal: "动机待核实",
       sources: [{ t: "MyLondon", u: "https://www.mylondon.news/news/south-london-news/woman-stabbed-death-lewisham-named-28897688" }]
     },
@@ -519,9 +518,9 @@ window.MEMORIAL = {
       age: null, date: "2024-08-15", dateText: "2024年8月", place: "赞比亚 · 基特韦",
       outcome: "遇难",
       summary: "一位来自江西的中国公民，在赞比亚基特韦遭到抢劫袭击，不幸遇难。",
-      detail: ["2024年8月，一位江西籍的范先生在赞比亚基特韦遭到抢劫袭击，不幸遇难。目前的信息只有中国驻赞比亚使馆的通报，按本站标准列入待观察，等待更多独立来源。"],
+      detail: ["2024年8月，一位江西籍的范先生在赞比亚基特韦遭到抢劫袭击，不幸遇难。目前的信息只有中国驻赞比亚使馆的通报，等待更多独立来源。"],
       legal: "抢劫袭击；族裔动机待核实",
-      sources: [{ t: "中国驻赞比亚使馆通报（作为线索）" }]
+      sources: [{ t: "中国驻赞比亚使馆通报" }]
     },
     {
       id: "sydney", section: "watch", label: "watch", kind: "event",
@@ -532,7 +531,7 @@ window.MEMORIAL = {
       detail: [
         "2025年5月，悉尼 Eastgardens 一对来自中国的夫妇遭到约七名12到16岁的青少年袭击。妻子被打倒后遭到反复踢打，全身多处淤伤、手指骨折、视力受损。",
         "华人社区反应强烈，近三万人签名请愿，要求改革青少年司法制度。多名未成年人被控袭击罪。",
-        "警方没有确认种族动机，按本站标准列入待观察。"
+        "警方没有确认种族动机。"
       ],
       legal: "多名未成年人被控袭击罪；种族动机未确认",
       sources: [{ t: "The Guardian", u: "https://www.theguardian.com/australia-news/2025/may/30/alleged-attack-on-chinese-couple-leads-30000-people-to-sign-petition-to-toughen-australian-youth-laws-ntwnfb" }, { t: "ABC News" }]
@@ -545,7 +544,7 @@ window.MEMORIAL = {
       summary: "2024到2025年，尼日利亚多地发生针对中国工人的武装袭击和绑架。",
       detail: [
         "2024到2025年，尼日利亚多地发生针对中国工人的武装袭击和绑架，据路透社报道，2025年9月的一次袭击中，有保护中国工人的安保人员遇害。",
-        "这些事件与绑架勒索、武装冲突交织在一起。是否属于针对华人的族裔暴力，还需要更多证据，按本站标准列入待观察。"
+        "这些事件与绑架勒索、武装冲突交织在一起。是否属于针对华人的族裔暴力，还需要更多证据。"
       ],
       legal: "武装袭击、绑架；族裔动机待核实",
       sources: [{ t: "Reuters", u: "https://www.reuters.com/world/china/gunmen-nigeria-attack-chinese-workers-kill-security-officials-2025-09-06/" }]
@@ -556,14 +555,14 @@ window.MEMORIAL = {
     {"id": "quijencio18", "section": "asianface", "label": "yellow", "kind": "person", "name": "Marilyn Quijencio", "nameAlt": "菲律宾裔护士", "date": "2018-07-28", "place": "加拿大 · 多伦多地铁一号线", "outcome": "遭推搡拉扯，手机被抢", "summary": "一位菲律宾裔护士在上班途中搭乘地铁时，被误认为中国人而遭到“滚回中国”的辱骂，对方在拉扯中抢走了她的手机。", "detail": ["2018年7月28日下午，菲律宾裔护士 Marilyn Quijencio 与同事搭乘多伦多地铁一号线前往上班途中，拒绝了一名年轻乘客索要香烟和零钱的要求后遭到针对。对方冲她大喊“滚回中国去”等反华、排外辱骂，并在以为她用手机录像时上前强抢手机。", "双方在车厢内发生肢体推搡与拉扯，同车一名加拿大武装部队成员挺身录像并拉响紧急警报，袭击者在列车进站后带着手机逃离。", "2018年8月1日，一名19岁嫌疑人向多伦多警方自首，被控抢劫罪及违反缓刑规定，案件未以仇恨犯罪罪名起诉。"], "legal": "被控抢劫罪及违反缓刑规定；未以仇恨犯罪起诉", "sources": [{"t": "CTV News Toronto", "u": "https://www.ctvnews.ca/toronto/article/police-investigating-robbery-stemming-from-video-of-altercation-on-ttc-subway/"}, {"t": "Global News", "u": "https://globalnews.ca/news/4365694/suspect-charged-ttc-robbery/"}, {"t": "Daily Hive Toronto", "u": "https://dailyhive.com/toronto/toronto-ttc-subway-robbery-arrest"}, {"t": "Asia Times", "u": "https://asiatimes.com/2018/08/woman-charged-with-theft-after-racial-assault-on-filipina/"}]},
     {"id": "ottawa18", "section": "main", "label": "yellow", "kind": "person", "name": "Jenny Dao-D'Angelo", "nameAlt": "加拿大华裔女性", "date": "2018-09-14", "place": "加拿大 · 渥太华", "outcome": "被车辆撞击并遭击打肩部", "summary": "她推着婴儿并陪着母亲和88岁外祖母庆生后走向停车场，遭人驾车撞击、打伤肩部，并被辱骂“滚回你的国家”。", "detail": ["2018年9月14日，在加拿大出生的华裔女性 Jenny Dao-D'Angelo 刚与母亲、婴儿以及88岁的外祖母吃完生日午餐，在渥太华 Merivale 路的一处停车场走向自家车辆时，遭到一辆正急着等车位的汽车撞击，并在对方口出针对华人的种族辱骂、叫嚣“滚回你的国家”时肩部被击打。", "她拍摄了部分现场冲突视频并向警方报案。9月21日，渥太华警方表示在分别向双方了解情况后，决定不提起刑事指控，仅对涉事者予以口头警告。", "Jenny Dao-D'Angelo 在回应中表示，公布视频是希望社会正视仍然存在的反亚裔种族歧视。"], "legal": "警方口头警告涉事者，未提起刑事指控", "sources": [{"t": "Ottawa Citizen", "u": "https://ottawacitizen.com/news/local-news/no-charges-in-racially-charged-incident-caught-on-viral-video"}, {"t": "Global News", "u": "https://globalnews.ca/news/4474030/no-charges-alleged-racial-slur-ottawa/"}, {"t": "CityNews Ottawa", "u": "https://ottawa.citynews.ca/2018/09/20/ottawa-woman-alleges-racist-harassment-assault-in-parking-lot-1054387/"}]},
     {"id": "kitwe18", "section": "region", "label": "yellow", "kind": "event", "name": "基特韦的华人商铺与中资企业", "nameAlt": "赞比亚铜带省基特韦骚乱", "date": "2018-11-05", "place": "赞比亚 · 基特韦", "outcome": "多家华人商铺与中资冶炼厂遭袭击洗劫", "summary": "国有林业公司将被卖给中资的传言引发抗议并演变为骚乱，示威者高喊反华口号，专门冲击并洗劫了当地华人商铺及中资冶炼厂。", "detail": ["2018年11月5日，赞比亚铜带省基特韦多个社区因流传“国有木材与林业公司 ZAFFICO 将被出售给中资私人买家”的传言爆发抗议，随后演变为骚乱。", "当地独立媒体报道显示，抗议的锯木工人与居民封锁道路并高喊反华及反政府口号，指责当局偏袒中国人而挤压当地生计；多家位于 Kawama 等社区的华人商铺以及位于 Racecourse 的一家中资铜冶炼厂遭到强闯和洗劫。警方随后逮捕了逾百名涉事人员。", "多方说法：赞比亚政府否认出售 ZAFFICO 并指责反对派煽动排华情绪；当地独立媒体和社区记录则指出，政治动员、就业与生计焦虑和反华针对性交织在一起，致使当地华人商户成为直接受害目标。"], "legal": "当地无专门仇恨犯罪立法；警方以暴乱和抢劫罪逮捕逾百人", "sources": [{"t": "News Diggers (Zambia)", "u": "https://diggers.news/local/2018/11/05/kitwe-residents-riot-over-zaffico-sale-again/"}, {"t": "Open Zambia", "u": "https://www.openzambia.com/politics/2018/11/6/over-100-picked-up-by-police-in-anti-china-protests-in-kitwe"}, {"t": "The Guardian (Nigeria)", "u": "https://guardian.ng/news/zambia-blames-opposition-for-anti-china-attacks/"}]},
-    {"id": "huang19", "section": "watch", "label": "watch", "kind": "person", "name": "黄奕爱", "nameAlt": "Yik Oi Huang", "age": 88, "date": "2019-01-08", "place": "美国 · 旧金山访谷区", "outcome": "遇难（2020年1月3日伤重去世）", "summary": "88岁的她在社区公园晨练时遭残忍殴打和抢劫，一年后伤重离世。嫌疑人在13天内接连袭击了六名亚裔，但检方未以仇恨犯罪起诉。", "detail": ["2019年1月8日清晨，88岁的华裔老奶奶黄奕爱在旧金山访谷区（Visitacion Valley）公园晨练时遭到袭击和抢劫，头部及全身多处重伤，长期住院救治后于2020年1月3日离世。", "嫌疑人在2019年1月13天内接连作案，受害者中包括六名亚裔、三名长者和三名儿童。2025年11月4日，旧金山陪审团裁定嫌疑人一级谋杀、虐待长者、抢劫等25项重罪成立；检方按抢劫及暴力重罪审理此案，未正式以仇恨犯罪起诉，量刑程序因更换辩护律师延至2026年推进。", "亚裔社区对此案深感悲痛并持续关注长者安全。2024年6月，旧金山将该公园正式更名为“黄奕爱和平友谊公园”。因检方未认定或起诉仇恨动机，按本站标准列入待观察。"], "legal": "2025年11月被判一级谋杀等25项重罪成立（预计面临无期徒刑，量刑延至2026年）；未以仇恨犯罪起诉", "sources": [{"t": "CBS San Francisco", "u": "https://www.cbsnews.com/sanfrancisco/news/san-francisco-keonte-gathron-guilty-murder-yik-oi-huang-anti-asian-attacks/"}, {"t": "SFGate", "u": "https://www.sfgate.com/news/bayarea/article/89-Year-Old-Woman-Dies-Almost-A-Year-After-Brutal-14950622.php"}, {"t": "The Voice of San Francisco", "u": "https://thevoicesf.org/judge-fleming-appoints-attorney-for-convicted-killer-of-grandma-huang/"}, {"t": "世界日报", "u": "https://www.worldjournal.com/wj/story/121519/9119127?zh-cn"}]},
+    {"id": "huang19", "section": "watch", "label": "watch", "kind": "person", "name": "黄奕爱", "nameAlt": "Yik Oi Huang", "age": 88, "date": "2019-01-08", "place": "美国 · 旧金山访谷区", "outcome": "遇难（2020年1月3日伤重去世）", "summary": "88岁的她在社区公园晨练时遭残忍殴打和抢劫，一年后伤重离世。嫌疑人在13天内接连袭击了六名亚裔，但检方未以仇恨犯罪起诉。", "detail": ["2019年1月8日清晨，88岁的华裔老奶奶黄奕爱在旧金山访谷区（Visitacion Valley）公园晨练时遭到袭击和抢劫，头部及全身多处重伤，长期住院救治后于2020年1月3日离世。", "嫌疑人在2019年1月13天内接连作案，受害者中包括六名亚裔、三名长者和三名儿童。2025年11月4日，旧金山陪审团裁定嫌疑人一级谋杀、虐待长者、抢劫等25项重罪成立；检方按抢劫及暴力重罪审理此案，未正式以仇恨犯罪起诉，量刑程序因更换辩护律师延至2026年推进。", "亚裔社区对此案深感悲痛并持续关注长者安全。2024年6月，旧金山将该公园正式更名为“黄奕爱和平友谊公园”。因检方未认定或起诉仇恨动机。"], "legal": "2025年11月被判一级谋杀等25项重罪成立（预计面临无期徒刑，量刑延至2026年）；未以仇恨犯罪起诉", "sources": [{"t": "CBS San Francisco", "u": "https://www.cbsnews.com/sanfrancisco/news/san-francisco-keonte-gathron-guilty-murder-yik-oi-huang-anti-asian-attacks/"}, {"t": "SFGate", "u": "https://www.sfgate.com/news/bayarea/article/89-Year-Old-Woman-Dies-Almost-A-Year-After-Brutal-14950622.php"}, {"t": "The Voice of San Francisco", "u": "https://thevoicesf.org/judge-fleming-appoints-attorney-for-convicted-killer-of-grandma-huang/"}, {"t": "世界日报", "u": "https://www.worldjournal.com/wj/story/121519/9119127?zh-cn"}]},
     {"id": "seaport19", "section": "main", "label": "orange", "kind": "event", "name": "海港城自助餐厅的三位华裔遇难者", "nameAlt": "潘富辉（Fufai Pun）· 伍灿强（Thang Ng）· 潘子密（Tsz Mat Pun）", "ageText": "34岁、60岁与50岁", "date": "2019-01-15", "place": "美国 · 纽约布鲁克林羊头湾", "outcome": "三人遇难", "summary": "袭击者持铁锤闯入中餐馆，绕开非亚裔员工，专门袭击三名华裔员工和店主，致三人全部遇难。检方以仇恨犯罪谋杀罪起诉。", "detail": ["2019年1月15日傍晚，一名男子持铁锤闯入纽约布鲁克林羊头湾的海港城自助餐厅（Seaport Buffet），明确告知店内一位拉丁裔员工不会伤害他，随后专门袭击店内的华裔工作人员。34岁的厨师潘富辉当日遇难，60岁的经理伍灿强于1月18日去世，50岁的合资店主兼主厨潘子密于1月24日伤重不治。", "袭击者向警方供称其因观看了一部电影而产生偏见，专门针对亚裔男性行凶。布鲁克林地方检察官办公室以一级谋杀、六项仇恨犯罪形式的二级谋杀等21项罪名起诉。", "2022年1月，布鲁克林最高法院采纳精神疾病免责的抗辩裁定，将袭击者无限期收押于安全精神医疗机构。这一司法结果引发遇难者家属及当地华人社区的强烈不满与抗议。"], "legal": "大陪审团以仇恨犯罪形式的谋杀罪等21项罪名起诉；2022年1月法院裁定因严重精神疾病不负刑责，无限期收押于精神医疗机构", "sources": [{"t": "布鲁克林地方检察官办公室", "u": "https://www.brooklynda.org/2019/02/04/brooklyn-man-indicted-on-multiple-counts-of-murder-including-as-a-hate-crime-for-allegedly-killing-three-asian-men-in-hammer-attack/"}, {"t": "CBS New York", "u": "https://www.cbsnews.com/newyork/news/restaurant-hammer-attack/"}, {"t": "Bklyner", "u": "https://bklyner.com/hammer-attack-death-two/"}]},
     {"id": "creteil19", "section": "main", "label": "red", "kind": "event", "name": "巴黎南郊183路公交沿线亚裔居民", "nameAlt": "Vitry-sur-Seine / Ivry-sur-Seine / 巴黎十三区", "date": "2019-01-28", "dateText": "2019年1月至5月", "place": "法国 · 维特里、伊夫里与巴黎十三区", "outcome": "约三十起暴力抢劫与袭击（十名受害者出庭）", "summary": "数月间，袭击者在巴黎南郊专门挑华裔与亚裔女性实施暴力抢劫，法国法院历史性地首次在此类街头案件中认定了种族主义加重情节。", "detail": ["2019年1月28日至5月12日期间，巴黎十三区以及南郊瓦勒德马恩省的伊夫里（Ivry-sur-Seine）和维特里（Vitry-sur-Seine）沿183路公交线路连续发生约三十起针对亚裔居民的抢劫与暴力袭击，受害者绝大多数为华裔及亚裔女性。袭击者受“华人常随身携带大量现金”的刻板偏见驱使，专门跟踪并暴力拉扯抢夺手提包。", "法国华裔青年协会（AJCF）等团体设立协助机制鼓励受害者报案，最终十名受害者出庭作证并成为民事当事方。", "2020年5月15日，克雷泰伊（Créteil）轻罪法庭历史性地首次在此类暴力抢劫案中裁定“种族主义加重情节”（circonstance aggravante de racisme）成立，判处三至六年监禁；2020年11月12日，巴黎上诉法院将主犯刑期进一步加重至四至七年监禁。"], "legal": "克雷泰伊轻罪法庭及巴黎上诉法院认定种族主义加重情节成立，终审判处四至七年监禁", "sources": [{"t": "法国华裔青年协会（AJCF）", "u": "https://www.lajcf.fr/post/retour-sur-l-affaire-agressions-asiatiques-dans-le-94"}, {"t": "France Bleu", "u": "https://www.francebleu.fr/infos/faits-divers-justice/la-parole-se-libere-dans-la-communaute-asiatique-apres-les-agressions-dans-le-val-de-marne-1559295656"}, {"t": "94.citoyens.com", "u": "https://94.citoyens.com/2020/val-de-marne-de-3-a-6-ans-de-prison-pour-les-agresseurs-de-personnes-asiatiques,15-05-2020.html"}]},
-    {"id": "soltonsary19", "section": "watch", "label": "watch", "kind": "event", "name": "索尔顿萨里金矿的中国工人", "nameAlt": "Solton-Sary 金矿冲突 · 中资企业员工", "date": "2019-08-05", "place": "吉尔吉斯斯坦 · 纳伦州索尔顿萨里", "outcome": "数十名中国工人受伤住院", "summary": "在当地反华抗议情绪升温与牧场污染争议的背景下，数百名村民冲击中资金矿工地与工人发生石块冲突，约20至47名中国工人受伤。", "detail": ["2019年8月5日，吉尔吉斯斯坦纳伦州索尔顿萨里（Solton-Sary）金矿发生大规模冲突，约300至500名当地村民闯入中资矿业公司（Zhong Ji Mining）工地并与中国工人互相投掷石块，扣留部分工程车辆。吉尔吉斯斯坦卫生部通报，冲突初期有19名中国工人和1名当地人在纳伦州立医院住院，随后另有19名中国工人赴比什凯克就医，累计共有47名中国公民在冲突中受伤（含门诊轻伤）。", "多方说法：当地牧民指责矿区开发污染水源与牧场并导致牲畜大量死亡，要求中企撤离；吉国政府随后暂停了该矿企作业；中国驻比什凯克使馆则谴责袭击事件并要求彻查严惩。", "独立媒体指出，该事件直接源于矿业环保与社区补偿争议，但同时发生在2018年底至2019年初比什凯克多次爆发反华集会、当地对中资项目与债务不满加剧的整体氛围之中。本站如实记录其多重诱因。由于缺少专门针对华人的族裔证据，按本站标准列入待观察。"], "legal": "当地无仇恨犯罪专门立法；吉尔吉斯斯坦当局暂停涉事矿区作业并介入调查", "sources": [{"t": "Radio Free Europe / Radio Liberty", "u": "https://www.rferl.org/a/chinese-gold-mining-company-suspends-kyrgyz-operations/30097658.html"}, {"t": "24.kg", "u": "https://24.kg/english/125494__Solton-Sary_conflict_19_more_Chinese_workers_turn_for_medical_help/"}, {"t": "South China Morning Post", "u": "https://www.scmp.com/news/china/article/3021886/kyrgyzstan-halts-work-chinese-gold-mine-after-20-hurt-clashes-over-toxic"}]},
-    {"id": "kebbi26", "section": "watch", "label": "watch", "kind": "unnamed", "name": "凯比州公路工地的一名中国公民", "nameAlt": "Sokoto–Badagry 公路项目 · 姓名未公开", "date": "2026-10-08", "place": "尼日利亚 · 凯比州 Maiyama", "outcome": "遇难", "summary": "疑似极端武装分子袭击当地联邦高速公路工地，导致一名中国籍员工与两名担任安保的尼日利亚士兵遇害。", "detail": ["2026年10月8日，尼日利亚西北部凯比州 Maiyama 地方政府区 Gubba 村一处 Sokoto–Badagry 高速公路工地遭到疑似 Lakurawa 武装分子袭击。袭击造成一名中国籍员工及两名担任护卫的尼日利亚士兵当场遇难，另有两名平民受伤。", "凯比州警方表示袭击者从邻近的索科托州潜入，当地随后部署联合安全部队开展清剿并暂停工地施工。", "该事件与尼日利亚西北部的武装叛乱及基础设施安保风险交织，目前暂无证据显示系专门针对华裔的族裔仇恨，按本站标准列入待观察。"], "legal": "武装袭击案件；警方与军方联合追捕，族裔动机暂无证据", "sources": [{"t": "Punch Nigeria", "u": "https://punchng.com/terrorists-kill-two-soldiers-chinese-national-in-kebbi-attack/"}, {"t": "Channels Television", "u": "https://www.channelstv.com/2026/10/08/gunmen-kill-expatriate-two-others-in-kebbi-attack/"}, {"t": "Foundation for Investigative Journalism (FIJ)", "u": "https://fij.ng/article/terrorists-kill-2-military-men-chinese-national-in-reoccurring-attacks-on-federal-highway-construction-site/"}, {"t": "新华社英文网（作为线索）", "u": "https://english.news.cn/20261009/cb2c62a28a5b47788a5e95ce2b800826/c.html"}]},
-    {"id": "bauchi26", "section": "watch", "label": "watch", "kind": "person", "name": "王廷建", "nameAlt": "Wang Tingjian · 矿业勘测员", "age": 37, "date": "2026-11-14", "place": "尼日利亚 · 包奇州 Alkaleri", "outcome": "遇难", "summary": "37岁的中国籍矿业勘测员与随行警察在前往矿区作业途中遭遇武装分子伏击，双双不幸身亡。", "detail": ["2026年11月14日下午，受雇于 Zurfi 矿业公司的37岁中国籍矿业勘测员王廷建在尼日利亚包奇州 Alkaleri 地方政府区 Ruga 村附近乘车前往矿区途中，与随行的尼日利亚机动警察督察一同遭遇武装匪徒伏击。", "安保人员与武装分子交火，王廷建在试图奔逃避险时不幸中弹身亡，随行警官亦在交火中遇难。尼日利亚警方与军方随即展开联合搜捕，中国驻尼日利亚使领馆也发出安全提醒。", "事件发生在尼日利亚北部武装匪患和矿区抢劫绑架频发的背景下，目前尚无公开证据证明涉及针对华人的族裔动机，按本站标准列入待观察。"], "legal": "武装伏击致死；当地军警展开追捕，族裔动机暂无公开证据", "sources": [{"t": "Channels Television", "u": "https://www.channelstv.com/2026/11/16/bandits-kill-37-year-old-chinese-miner-police-inspector-in-bauchi/"}, {"t": "Nigerian Tribune", "u": "https://tribuneonlineng.com/bauchi-police-confirm-killing-of-chinese-inspector-by-bandits/"}, {"t": "Zagazola", "u": "https://zagazola.org/index.php/breaking-news/suspected-terrorists-kill-chinese-national-police-inspector-in-ambush-in-bauchi"}, {"t": "新华社英文网（作为线索）", "u": "https://english.news.cn/africa/20261118/70ff17870cb74d559f223967376272d0/c.html"}]},
-    {"id": "qinliang26", "section": "main", "label": "yellow", "kind": "person", "name": "梁钦", "nameAlt": "Qin “Angel” Liang / Qin Loiang · 美甲店主", "age": 43, "date": "2026-12-05", "place": "美国 · 纽约曼哈顿下东区", "outcome": "受伤", "summary": "她在自己经营的美甲店里遭到一名女子打砸店铺、高喊“中国人滚出去”，并被揪住头发拖出街头殴打致伤。", "detail": ["2026年12月5日上午，在纽约爆发声援遇害华裔厨师梁杰财的大规模抗议集会数小时前，43岁的福建籍美甲店主梁钦在曼哈顿下东区麦迪逊街的美甲店（Fancy Nails Salon II）内遭到一名女子袭击。嫌疑人进店后持续发表针对华人的歧视言论、高喊“中国人滚出去”，并打砸店内物品、殴打员工，随后揪住梁钦的头发将其拖到店外人行道殴打，致其面部受伤流血。", "一名正前往参加游行的华裔退役海军陆战队员路过并上前制止了施暴，警方随后逮捕了24岁的嫌疑人，初步以袭击与刑事毁坏财物等罪名起诉；梁钦已向警方补充陈述了嫌疑人发表种族歧视言论的经过。", "亚裔美国人基金会（TAAF）、纽约地方议员及民权组织公开呼吁警方将此案作为仇恨犯罪彻查。由于案发仅数日，截至2026年12月9日尚无正式加控仇恨犯罪罪名的公开检方公告，暂列为“有族裔针对证据”。"], "legal": "嫌疑人被捕并被控袭击与刑事毁坏等罪名；社区及民权组织正呼吁以仇恨犯罪调查起诉", "sources": [{"t": "世界日报", "u": "https://www.worldjournal.com/wj/story/121382/9929781?from=wj_catelistnews_index"}, {"t": "香港电台（RTHK / AP）", "u": "https://news.rthk.hk/rthk/en/component/k2/1880840-20261209.htm"}, {"t": "The Asian American Foundation (TAAF)", "u": "https://www.taaf.org/news/taaf-calls-for-hate-crime-probe-after-attack-on-nyc-salon-owner"}, {"t": "CAIR-NY", "u": "https://www.cair-ny.org/news/12/8/26-cair-ny-condemns-anti-asian-assault-on-lower-east-side-nail-salon-owner"}, {"t": "Mothership", "u": "https://mothership.sg/2026/12/nyc-salon-owner-attacked/"}]},
-    {"id": "man14th26", "section": "watch", "label": "watch", "kind": "unnamed", "name": "曼哈顿14街地铁站的一位32岁亚裔女性", "nameAlt": "姓名未公开", "age": 32, "date": "2026-12-08", "place": "美国 · 纽约曼哈顿14街地铁站", "outcome": "受伤", "summary": "她在地铁站走下楼梯时，被一名陌生人无故用装有钝器的包袋猛击头面部。案件发生在梁杰财去世数日后，引发社区高度不安。", "detail": ["2026年12月8日上午10时许，一位32岁的亚裔女性在纽约曼哈顿14街近七大道地铁站走下楼梯前往北行2号线站台时，一名背着行李的陌生人默默迎面走来，用装有钝器的包袋击打她的头面部后迅速逃离现场。受害者面部红肿疼痛，在现场拒绝了医疗送医。", "此案发生在纽约华裔厨师梁杰财遇害引发全城抗议与警戒的敏感时期，受到当地华文与英文媒体密切关注。由于袭击者未发表言语且尚在追查中，目前没有公开证据显示存在族裔动机，纽约市警方仍在调查，按本站标准列入待观察。"], "legal": "纽约市警局（NYPD）正在调查；嫌疑人在逃，族裔动机暂未确认", "sources": [{"t": "Hoodline", "u": "https://hoodline.com/2026/12/manhattan-subway-attacker-clubs-woman-with-bag-vanishes-into-14th-street-station/"}, {"t": "The Mirror US", "u": "https://www.themirror.com/news/us-news/commuter-left-frightened-shes-struck-2131453"}, {"t": "美国中文网", "u": "http://www.uschinews.com/static/content/JDHT/MGWX/2026-12-09/1580336974705856512.html"}]}
+    {"id": "soltonsary19", "section": "watch", "label": "watch", "kind": "event", "name": "索尔顿萨里金矿的中国工人", "nameAlt": "Solton-Sary 金矿冲突 · 中资企业员工", "date": "2019-08-05", "place": "吉尔吉斯斯坦 · 纳伦州索尔顿萨里", "outcome": "数十名中国工人受伤住院", "summary": "在当地反华抗议情绪升温与牧场污染争议的背景下，数百名村民冲击中资金矿工地与工人发生石块冲突，约20至47名中国工人受伤。", "detail": ["2019年8月5日，吉尔吉斯斯坦纳伦州索尔顿萨里（Solton-Sary）金矿发生大规模冲突，约300至500名当地村民闯入中资矿业公司（Zhong Ji Mining）工地并与中国工人互相投掷石块，扣留部分工程车辆。吉尔吉斯斯坦卫生部通报，冲突初期有19名中国工人和1名当地人在纳伦州立医院住院，随后另有19名中国工人赴比什凯克就医，累计共有47名中国公民在冲突中受伤（含门诊轻伤）。", "多方说法：当地牧民指责矿区开发污染水源与牧场并导致牲畜大量死亡，要求中企撤离；吉国政府随后暂停了该矿企作业；中国驻比什凯克使馆则谴责袭击事件并要求彻查严惩。", "独立媒体指出，该事件直接源于矿业环保与社区补偿争议，但同时发生在2018年底至2019年初比什凯克多次爆发反华集会、当地对中资项目与债务不满加剧的整体氛围之中。目前尚无专门针对华人的族裔证据。"], "legal": "当地无仇恨犯罪专门立法；吉尔吉斯斯坦当局暂停涉事矿区作业并介入调查", "sources": [{"t": "Radio Free Europe / Radio Liberty", "u": "https://www.rferl.org/a/chinese-gold-mining-company-suspends-kyrgyz-operations/30097658.html"}, {"t": "24.kg", "u": "https://24.kg/english/125494__Solton-Sary_conflict_19_more_Chinese_workers_turn_for_medical_help/"}, {"t": "South China Morning Post", "u": "https://www.scmp.com/news/china/article/3021886/kyrgyzstan-halts-work-chinese-gold-mine-after-20-hurt-clashes-over-toxic"}]},
+    {"id": "kebbi26", "section": "watch", "label": "watch", "kind": "unnamed", "name": "凯比州公路工地的一名中国公民", "nameAlt": "Sokoto–Badagry 公路项目 · 姓名未公开", "date": "2026-10-08", "place": "尼日利亚 · 凯比州 Maiyama", "outcome": "遇难", "summary": "疑似极端武装分子袭击当地联邦高速公路工地，导致一名中国籍员工与两名担任安保的尼日利亚士兵遇害。", "detail": ["2026年10月8日，尼日利亚西北部凯比州 Maiyama 地方政府区 Gubba 村一处 Sokoto–Badagry 高速公路工地遭到疑似 Lakurawa 武装分子袭击。袭击造成一名中国籍员工及两名担任护卫的尼日利亚士兵当场遇难，另有两名平民受伤。", "凯比州警方表示袭击者从邻近的索科托州潜入，当地随后部署联合安全部队开展清剿并暂停工地施工。", "该事件与尼日利亚西北部的武装叛乱及基础设施安保风险交织，目前暂无证据显示系专门针对华裔的族裔仇恨。"], "legal": "武装袭击案件；警方与军方联合追捕，族裔动机暂无证据", "sources": [{"t": "Punch Nigeria", "u": "https://punchng.com/terrorists-kill-two-soldiers-chinese-national-in-kebbi-attack/"}, {"t": "Channels Television", "u": "https://www.channelstv.com/2026/10/08/gunmen-kill-expatriate-two-others-in-kebbi-attack/"}, {"t": "Foundation for Investigative Journalism (FIJ)", "u": "https://fij.ng/article/terrorists-kill-2-military-men-chinese-national-in-reoccurring-attacks-on-federal-highway-construction-site/"}, {"t": "新华社英文网", "u": "https://english.news.cn/20261009/cb2c62a28a5b47788a5e95ce2b800826/c.html"}]},
+    {"id": "bauchi26", "section": "watch", "label": "watch", "kind": "person", "name": "王廷建", "nameAlt": "Wang Tingjian · 矿业勘测员", "age": 37, "date": "2026-11-14", "place": "尼日利亚 · 包奇州 Alkaleri", "outcome": "遇难", "summary": "37岁的中国籍矿业勘测员与随行警察在前往矿区作业途中遭遇武装分子伏击，双双不幸身亡。", "detail": ["2026年11月14日下午，受雇于 Zurfi 矿业公司的37岁中国籍矿业勘测员王廷建在尼日利亚包奇州 Alkaleri 地方政府区 Ruga 村附近乘车前往矿区途中，与随行的尼日利亚机动警察督察一同遭遇武装匪徒伏击。", "安保人员与武装分子交火，王廷建在试图奔逃避险时不幸中弹身亡，随行警官亦在交火中遇难。尼日利亚警方与军方随即展开联合搜捕，中国驻尼日利亚使领馆也发出安全提醒。", "事件发生在尼日利亚北部武装匪患和矿区抢劫绑架频发的背景下，目前尚无公开证据证明涉及针对华人的族裔动机。"], "legal": "武装伏击致死；当地军警展开追捕，族裔动机暂无公开证据", "sources": [{"t": "Channels Television", "u": "https://www.channelstv.com/2026/11/16/bandits-kill-37-year-old-chinese-miner-police-inspector-in-bauchi/"}, {"t": "Nigerian Tribune", "u": "https://tribuneonlineng.com/bauchi-police-confirm-killing-of-chinese-inspector-by-bandits/"}, {"t": "Zagazola", "u": "https://zagazola.org/index.php/breaking-news/suspected-terrorists-kill-chinese-national-police-inspector-in-ambush-in-bauchi"}, {"t": "新华社英文网", "u": "https://english.news.cn/africa/20261118/70ff17870cb74d559f223967376272d0/c.html"}]},
+    {"id": "qinliang26", "section": "main", "label": "yellow", "kind": "person", "name": "梁钦", "nameAlt": "Qin “Angel” Liang / Qin Loiang · 美甲店主", "age": 43, "date": "2026-12-05", "place": "美国 · 纽约曼哈顿下东区", "outcome": "受伤", "summary": "她在自己经营的美甲店里遭到一名女子打砸店铺、高喊“中国人滚出去”，并被揪住头发拖出街头殴打致伤。", "detail": ["2026年12月5日上午，在纽约爆发声援遇害华裔厨师梁杰才的大规模抗议集会数小时前，43岁的福建籍美甲店主梁钦在曼哈顿下东区麦迪逊街的美甲店（Fancy Nails Salon II）内遭到一名女子袭击。嫌疑人进店后持续发表针对华人的歧视言论、高喊“中国人滚出去”，并打砸店内物品、殴打员工，随后揪住梁钦的头发将其拖到店外人行道殴打，致其面部受伤流血。", "一名正前往参加游行的华裔退役海军陆战队员路过并上前制止了施暴，警方随后逮捕了24岁的嫌疑人，初步以袭击与刑事毁坏财物等罪名起诉；梁钦已向警方补充陈述了嫌疑人发表种族歧视言论的经过。", "亚裔美国人基金会（TAAF）、纽约地方议员及民权组织公开呼吁警方将此案作为仇恨犯罪彻查。由于案发仅数日，截至2026年12月9日尚无正式加控仇恨犯罪罪名的公开检方公告，暂列为“有族裔针对证据”。"], "legal": "嫌疑人被捕并被控袭击与刑事毁坏等罪名；社区及民权组织正呼吁以仇恨犯罪调查起诉", "sources": [{"t": "世界日报", "u": "https://www.worldjournal.com/wj/story/121382/9929781?from=wj_catelistnews_index"}, {"t": "香港电台（RTHK / AP）", "u": "https://news.rthk.hk/rthk/en/component/k2/1880840-20261209.htm"}, {"t": "The Asian American Foundation (TAAF)", "u": "https://www.taaf.org/news/taaf-calls-for-hate-crime-probe-after-attack-on-nyc-salon-owner"}, {"t": "CAIR-NY", "u": "https://www.cair-ny.org/news/12/8/26-cair-ny-condemns-anti-asian-assault-on-lower-east-side-nail-salon-owner"}, {"t": "Mothership", "u": "https://mothership.sg/2026/12/nyc-salon-owner-attacked/"}]},
+    {"id": "man14th26", "section": "watch", "label": "watch", "kind": "unnamed", "name": "曼哈顿14街地铁站的一位32岁亚裔女性", "nameAlt": "姓名未公开", "age": 32, "date": "2026-12-08", "place": "美国 · 纽约曼哈顿14街地铁站", "outcome": "受伤", "summary": "她在地铁站走下楼梯时，被一名陌生人无故用装有钝器的包袋猛击头面部。案件发生在梁杰才去世数日后，引发社区高度不安。", "detail": ["2026年12月8日上午10时许，一位32岁的亚裔女性在纽约曼哈顿14街近七大道地铁站走下楼梯前往北行2号线站台时，一名背着行李的陌生人默默迎面走来，用装有钝器的包袋击打她的头面部后迅速逃离现场。受害者面部红肿疼痛，在现场拒绝了医疗送医。", "此案发生在纽约华裔厨师梁杰才遇害引发全城抗议与警戒的敏感时期，受到当地华文与英文媒体密切关注。由于袭击者未发表言语且尚在追查中，目前没有公开证据显示存在族裔动机，纽约市警方仍在调查。"], "legal": "纽约市警局（NYPD）正在调查；嫌疑人在逃，族裔动机暂未确认", "sources": [{"t": "Hoodline", "u": "https://hoodline.com/2026/12/manhattan-subway-attacker-clubs-woman-with-bag-vanishes-into-14th-street-station/"}, {"t": "The Mirror US", "u": "https://www.themirror.com/news/us-news/commuter-left-frightened-shes-struck-2131453"}, {"t": "美国中文网", "u": "http://www.uschinews.com/static/content/JDHT/MGWX/2026-12-09/1580336974705856512.html"}]}
   ],
 
   events: {
@@ -592,7 +591,7 @@ window.MEMORIAL = {
         "本站按照“有族裔针对证据”收录，并持续寻找更多独立来源。"
       ],
       legal: "以抢劫杀人起诉；族裔动机持续核实",
-      sources: [{ t: "CNN" }, { t: "当地报道" }, { t: "中国外交部提醒（作为线索）" }]
+      sources: [{ t: "CNN" }, { t: "当地报道" }, { t: "中国外交部提醒" }]
     }
   },
 
@@ -601,7 +600,7 @@ window.MEMORIAL = {
     { date: "2020-03-11", text: "世卫组织宣布新冠大流行", level: 0 },
     { date: "2021-03-16", text: "亚特兰大枪击案", level: 1 },
     { date: "2021-05-20", text: "《COVID-19 仇恨犯罪法》签署", level: 2 },
-    { date: "2026-11-25", text: "梁杰财遇袭", level: 0, anchor: "right" }
+    { date: "2026-11-25", text: "梁杰才遇袭", level: 0, anchor: "right" }
   ],
 
   // FBI 反亚裔单一偏见事件数（据资料库汇总；需与 FBI 原始年报逐项核对）

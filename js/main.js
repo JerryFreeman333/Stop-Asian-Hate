@@ -655,6 +655,228 @@
     requestAnimationFrame(loop);
   }
 
+  /* ═════════ 粒子纷飞：朋友圈 → 纪念肖像 ═════════ */
+  (function memorialMorph() {
+    var wrap = $("#memorialMorph"), cvs = $("#morphCanvas"), imgA = $("#morphImgA"), imgB = $("#morphImgB"), replay = $("#morphReplay");
+    if (!wrap || !cvs || !imgA || !imgB) return;
+    if (reduceMotion || !cvs.getContext) {
+      wrap.classList.add("is-done");
+      if (replay) replay.hidden = true;
+      return;
+    }
+
+    var ctx = cvs.getContext("2d"), dpr = Math.min(window.devicePixelRatio || 1, 2);
+    var particles = null, animId = 0, ambientId = 0, played = false, playing = false;
+    var CW = 0, CH = 0, OX = 0, OY = 0, SW = 0, SH = 0;
+
+    function sizeCanvas() {
+      var st = $(".morph__stage", wrap).getBoundingClientRect();
+      var cr = cvs.getBoundingClientRect();
+      if (!st.width || !cr.width) return false;
+      CW = cvs.width = Math.round(cr.width * dpr);
+      CH = cvs.height = Math.round(cr.height * dpr);
+      OX = (st.left - cr.left) * dpr;
+      OY = (st.top - cr.top) * dpr;
+      SW = st.width * dpr;
+      SH = st.height * dpr;
+      return true;
+    }
+
+    function sampleImage(img, mode, limit) {
+      var gw = 128, gh = 160;
+      var off = document.createElement("canvas");
+      off.width = gw; off.height = gh;
+      var octx = off.getContext("2d");
+      octx.fillStyle = "#000";
+      octx.fillRect(0, 0, gw, gh);
+      var iw = img.naturalWidth || gw, ih = img.naturalHeight || gh;
+      var scale = mode === "contain" ? Math.min(gw / iw, gh / ih) : Math.max(gw / iw, gh / ih);
+      var dw = iw * scale, dh = ih * scale;
+      octx.drawImage(img, (gw - dw) / 2, (gh - dh) / 2, dw, dh);
+      var data = octx.getImageData(0, 0, gw, gh).data;
+      var pts = [];
+      for (var y = 0; y < gh; y += 2) {
+        for (var x = 0; x < gw; x += 2) {
+          var idx = (y * gw + x) * 4;
+          var r = data[idx], g = data[idx + 1], b = data[idx + 2];
+          var lum = 0.299 * r + 0.587 * g + 0.114 * b;
+          if (mode === "contain" && lum < 22) continue;
+          if (mode === "cover" && lum < 16) continue;
+          pts.push({ nx: x / gw, ny: y / gh, r: r, g: g, b: b, lum: lum });
+        }
+      }
+      // Shuffle deterministically-ish and trim to limit
+      for (var i = pts.length - 1; i > 0; i--) {
+        var j = Math.floor(Math.random() * (i + 1));
+        var tmp = pts[i]; pts[i] = pts[j]; pts[j] = tmp;
+      }
+      return pts.slice(0, limit);
+    }
+
+    function buildParticles() {
+      var N = window.innerWidth < 760 ? 1500 : 2600;
+      var srcA = [], srcB = [];
+      try {
+        srcA = sampleImage(imgA, "cover", N);
+        srcB = sampleImage(imgB, "contain", N);
+      } catch (e) {
+        // Fallback if canvas is tainted (e.g. file://)
+        srcA = []; srcB = [];
+      }
+      var list = [];
+      var count = srcA.length && srcB.length ? Math.min(N, Math.max(srcA.length, srcB.length)) : 1200;
+      for (var i = 0; i < count; i++) {
+        var a = srcA.length ? srcA[i % srcA.length] : { nx: Math.random(), ny: Math.random(), r: 225, g: 190, b: 140 };
+        var b = srcB.length ? srcB[i % srcB.length] : { nx: 0.15 + Math.random() * 0.7, ny: 0.12 + Math.random() * 0.76, r: 235, g: 228, b: 214 };
+        var angle = Math.random() * Math.PI * 2;
+        var dist = 0.18 + Math.random() * 0.42;
+        // Diagonal release wave from bottom-right upward
+        var delay = ((1 - a.ny) * 0.16 + a.nx * 0.1 + Math.random() * 0.1);
+        list.push({
+          ax: a.nx, ay: a.ny, ar: a.r, ag: a.g, ab: a.b,
+          bx: b.nx, by: b.ny, br: b.r, bg: b.g, bb: b.b,
+          mx: a.nx + Math.cos(angle) * dist + (Math.random() - 0.3) * 0.2,
+          my: a.ny + Math.sin(angle) * dist - (0.14 + Math.random() * 0.24),
+          delay: delay,
+          sz: (1.1 + Math.random() * 1.4) * dpr,
+          gold: Math.random() < 0.34,
+          ph: Math.random() * Math.PI * 2
+        });
+      }
+      return list;
+    }
+
+    function ensureReady(cb) {
+      var ok = 0;
+      function check() { if (++ok >= 2) cb(); }
+      [imgA, imgB].forEach(function (im) {
+        if (im.complete && im.naturalWidth) check();
+        else { im.addEventListener("load", check, { once: true }); im.addEventListener("error", check, { once: true }); }
+      });
+    }
+
+    function startAmbient() {
+      cancelAnimationFrame(ambientId);
+      var motes = [];
+      for (var i = 0; i < 36; i++) {
+        motes.push({
+          x: Math.random() * CW, y: Math.random() * CH,
+          vy: (0.12 + Math.random() * 0.28) * dpr,
+          r: (0.7 + Math.random() * 1.4) * dpr,
+          ph: Math.random() * Math.PI * 2,
+          a: 0.2 + Math.random() * 0.45
+        });
+      }
+      function tick(now) {
+        if (playing) return;
+        ctx.clearRect(0, 0, CW, CH);
+        for (var i = 0; i < motes.length; i++) {
+          var m = motes[i];
+          m.y -= m.vy;
+          m.x += Math.sin(now / 1900 + m.ph) * 0.18 * dpr;
+          if (m.y < 0) { m.y = CH; m.x = Math.random() * CW; }
+          var al = m.a * (0.55 + 0.45 * Math.sin(now / 900 + m.ph));
+          ctx.fillStyle = "rgba(232,186,118," + al.toFixed(3) + ")";
+          ctx.beginPath();
+          ctx.arc(m.x, m.y, m.r, 0, Math.PI * 2);
+          ctx.fill();
+        }
+        ambientId = requestAnimationFrame(tick);
+      }
+      ambientId = requestAnimationFrame(tick);
+    }
+
+    function play() {
+      ensureReady(function () {
+        if (!sizeCanvas()) return;
+        if (!particles) particles = buildParticles();
+        cancelAnimationFrame(animId);
+        cancelAnimationFrame(ambientId);
+        playing = true;
+        wrap.classList.remove("is-done", "is-dissolving");
+        void wrap.offsetWidth;
+
+        var DUR = 4200, t0 = performance.now();
+        function frame(now) {
+          var elapsed = now - t0;
+          var p = Math.min(elapsed / DUR, 1);
+
+          if (p > 0.08 && !wrap.classList.contains("is-dissolving")) wrap.classList.add("is-dissolving");
+          if (p > 0.80 && !wrap.classList.contains("is-done")) wrap.classList.add("is-done");
+
+          // Soft trail fade during peak scatter, clean fadeout at end
+          ctx.clearRect(0, 0, CW, CH);
+          var fadeAll = p > 0.84 ? Math.max(0, 1 - (p - 0.84) / 0.16) : 1;
+
+          for (var i = 0; i < particles.length; i++) {
+            var pt = particles[i];
+            var lp = Math.max(0, Math.min(1, (p - pt.delay * 0.65) / (0.82 - pt.delay * 0.25)));
+            if (lp <= 0) continue;
+
+            // Ease-in-out cubic along quadratic Bezier (start -> swirl scatter -> target)
+            var u = lp < 0.5 ? 4 * lp * lp * lp : 1 - Math.pow(-2 * lp + 2, 3) / 2;
+            var inv = 1 - u;
+            var swirl = Math.sin(u * Math.PI) * 0.055;
+            var nx = inv * inv * pt.ax + 2 * inv * u * (pt.mx + Math.cos(u * 5 + pt.ph) * swirl) + u * u * pt.bx;
+            var ny = inv * inv * pt.ay + 2 * inv * u * (pt.my + Math.sin(u * 4 + pt.ph) * swirl) + u * u * pt.by;
+
+            var x = OX + nx * SW;
+            var y = OY + ny * SH;
+            var scatterPeak = Math.sin(u * Math.PI);
+            var r = pt.gold && scatterPeak > 0.25 ? Math.round(pt.ar * (1 - scatterPeak) + 235 * scatterPeak) : Math.round(pt.ar * (1 - u) + pt.br * u);
+            var g = pt.gold && scatterPeak > 0.25 ? Math.round(pt.ag * (1 - scatterPeak) + 184 * scatterPeak) : Math.round(pt.ag * (1 - u) + pt.bg * u);
+            var b = pt.gold && scatterPeak > 0.25 ? Math.round(pt.ab * (1 - scatterPeak) + 108 * scatterPeak) : Math.round(pt.ab * (1 - u) + pt.bb * u);
+            var alpha = Math.min(1, lp * 4) * (0.62 + 0.38 * scatterPeak) * fadeAll;
+
+            ctx.fillStyle = "rgba(" + r + "," + g + "," + b + "," + alpha.toFixed(3) + ")";
+            var rad = pt.sz * (0.85 + 0.55 * scatterPeak);
+            ctx.fillRect(x - rad * 0.5, y - rad * 0.5, rad, rad);
+          }
+
+          if (p < 1) {
+            animId = requestAnimationFrame(frame);
+          } else {
+            playing = false;
+            ctx.clearRect(0, 0, CW, CH);
+            startAmbient();
+          }
+        }
+        animId = requestAnimationFrame(frame);
+      });
+    }
+
+    new IntersectionObserver(function (entries, obs) {
+      if (!entries[0].isIntersecting || played) return;
+      played = true; obs.disconnect();
+      setTimeout(play, 450);
+    }, { threshold: 0.35 }).observe(wrap);
+
+    if (replay) replay.addEventListener("click", play);
+    window.addEventListener("resize", function () { if (played && !playing) sizeCanvas(); });
+  })();
+
+  /* ═════════ 起诉书图片灯箱 ═════════ */
+  (function initLightbox() {
+    var btn = $("#openComplaint"), lb = $("#lightbox"), lbImg = $("#lightboxImg");
+    if (!btn || !lb || !lbImg) return;
+    function openLb() {
+      var srcImg = $("img", btn);
+      lbImg.src = srcImg.currentSrc || srcImg.src;
+      lbImg.alt = srcImg.alt;
+      lb.hidden = false;
+      document.body.classList.add("is-modal");
+      $(".lightbox__close", lb).focus();
+    }
+    function closeLb() {
+      lb.hidden = true;
+      document.body.classList.remove("is-modal");
+      btn.focus();
+    }
+    btn.addEventListener("click", openLb);
+    $$("[data-lb-close]", lb).forEach(function (el) { el.addEventListener("click", closeLb); });
+    document.addEventListener("keydown", function (e) { if (e.key === "Escape" && !lb.hidden) closeLb(); });
+  })();
+
   /* ───────── 其他 ───────── */
   $("#updated").textContent = fmtDate(D.updated);
   var creditList = $("#credits");

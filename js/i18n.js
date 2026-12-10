@@ -28,7 +28,7 @@
     featuredChip: "本站献给他",
     noMatch: "没有找到符合条件的名字。",
     count: "共 {n} 条记录",
-    countAll: "：本站献给梁杰财，正式收录 {people} 条，待观察 {watch} 条（不计入统计）",
+    countAll: "：本站献给梁杰才，正式收录 {people} 条，待观察 {watch} 条（不计入统计）",
     srcFallback: "详见资料库",
     unnamedNote: "名字没有出现在公开报道里。我们仍然记下这一天，记下这个人曾经在那里。",
     ariaUnlit: "{name}，尚未被照亮",

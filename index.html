@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>献给梁杰财 · 我们记得 | 东亚裔与华人遭受仇恨暴力纪念（2018–2026）</title>
-  <meta name="description" content="献给梁杰财（Jacky Jie Cai Liang），以及2018–2026年间因为一张亚洲面孔而受伤、失去生命的人。" />
+  <title>献给梁杰才 · 我们记得 | 东亚裔与华人遭受仇恨暴力纪念（2018–2026）</title>
+  <meta name="description" content="献给梁杰才（Jacky Jie Cai Liang），以及2018–2026年间因为一张亚洲面孔而受伤、失去生命的人。" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Noto+Serif+SC:wght@300;400;500;700;900&display=swap" rel="stylesheet" />
@@ -39,7 +39,7 @@
   <header class="nav" id="nav">
     <a class="nav__mark" href="#hero" data-i18n="intro.08">我们记得</a>
     <nav class="nav__links" aria-label="主要章节" data-i18n-aria-label="attr.01">
-      <a href="#who" class="nav__opt" data-i18n="intro.09">梁杰财</a>
+      <a href="#who" class="nav__opt" data-i18n="intro.09">梁杰才</a>
       <a href="#names" data-i18n="intro.10">他们的名字</a>
       <a href="#numbers" class="nav__opt" data-i18n="intro.11">数字</a>
       <a href="#why" class="nav__opt" data-i18n="intro.12">为什么</a>
@@ -59,7 +59,7 @@
       <div class="hero__shade"></div>
       <div class="hero__content">
         <p class="eyebrow" data-i18n="hero.01">献给</p>
-        <h1 class="hero__name">梁杰财</h1>
+        <h1 class="hero__name">梁杰才</h1>
         <p class="hero__en">Jacky Jie Cai Liang</p>
         <div class="hero__rule"></div>
         <p class="hero__meta" data-i18n="hero.02">四十二岁 · 厨师 · 广东恩平</p>
@@ -73,7 +73,6 @@
         <span>往下，听他的故事</span>
         <i></i>
       </a>
-      <p class="hero__caption" data-i18n="hero.05">插图：空无一人的站台（AI 生成的示意图像，不是案发现场）</p>
     </section>
 
     <!-- ═════════ 他是谁 ═════════ -->
@@ -81,11 +80,32 @@
       <div class="chapter__num reveal" data-i18n="who.01">一</div>
       <h2 class="chapter__title reveal" data-i18n="who.02">他是谁</h2>
       <div class="prose">
-        <p class="reveal" data-i18n-html="who.03">他叫<strong>梁杰财</strong>，英文名 Jacky。</p>
+        <p class="reveal" data-i18n-html="who.03">他叫<strong>梁杰才</strong>，英文名 Jacky。</p>
         <p class="reveal" data-i18n="who.04">广东恩平人。2022年，他来到纽约，在布鲁克林一家中餐馆的后厨做厨师。</p>
         <p class="reveal" data-i18n-html="who.05">后厨的活儿，一站就是一整天。<br />他把挣来的钱寄回家。</p>
         <p class="reveal" data-i18n-html="who.06">家里，有他七十五岁的母亲，<br />和他十一岁的儿子。</p>
         <p class="reveal prose__quiet" data-i18n-html="who.07">他和千千万万来到这座城市的人一样：<br />普通，勤恳，话不多，<br />为了远方的家，在异乡努力地活着。</p>
+      </div>
+
+      <div class="moment reveal">
+        <figure class="moment__photo">
+          <img src="assets/photos/jacky-wechat.jpg" alt="梁杰才2026年3月6日的微信朋友圈：他正为年迈的母亲按摩腿部" data-i18n-alt="attr.23" loading="lazy" />
+        </figure>
+        <div class="moment__text">
+          <p class="moment__date" data-i18n="who.08">2026年3月6日 · 他的微信朋友圈</p>
+          <p class="moment__desc" data-i18n="who.09">在他生前发过的这条朋友圈里，他俯下身，为年迈的母亲轻轻按摩她常年疼痛的腿。他在照片下面写下：</p>
+          <blockquote class="moment__poem" data-i18n-html="who.10">如果世上<br />只有一个爱你的人<br />那一定是她<br />日月星辰四季变换充许迟<br />唯有尽孝不可待</blockquote>
+          <p class="moment__note" data-i18n="who.11">写下这句话八个多月后，他再也没能回到母亲身边。</p>
+        </div>
+      </div>
+
+      <div class="morph reveal" id="memorialMorph">
+        <div class="morph__stage">
+          <canvas class="morph__canvas" id="morphCanvas" aria-hidden="true"></canvas>
+          <img class="morph__img morph__img--a" id="morphImgA" src="assets/photos/jacky-wechat.jpg" alt="" aria-hidden="true" />
+          <img class="morph__img morph__img--b" id="morphImgB" src="assets/photos/jacky-portrait.jpg" alt="梁杰才纪念肖像：Jacky Liang Jie Cai — Chef, Husband, Father, Son" data-i18n-alt="attr.24" />
+        </div>
+        <button type="button" class="morph__replay" id="morphReplay" data-i18n="who.12">重看粒子流转</button>
       </div>
     </section>
 
@@ -124,7 +144,6 @@
           </div>
         </li>
       </ol>
-      <p class="note reveal" data-i18n="night.11">我们不展示任何袭击画面。他应该被记住的，是他活着的样子。</p>
     </section>
 
     <!-- ═════════ 九天 ═════════ -->
@@ -134,7 +153,7 @@
         <!-- 由 JS 生成 -->
       </div>
       <p class="nine__end" id="nineEnd" data-i18n-html="nine.02">
-        2026年12月4日，梁杰财离开了这个世界。<br />
+        2026年12月4日，梁杰才离开了这个世界。<br />
         <span>法医认定死因为头部钝器伤，死亡方式为他杀。</span>
       </p>
     </section>
@@ -144,14 +163,27 @@
       <div class="chapter__num reveal" data-i18n="justice.01">三</div>
       <h2 class="chapter__title reveal" data-i18n="justice.02">我们仍在追问</h2>
 
-      <div class="facts reveal">
-        <p class="facts__lead" data-i18n="justice.03">三名未成年人被捕。</p>
-        <ul>
-          <li data-i18n-html="justice.04"><b>17岁少年</b>：大陪审团以二级谋杀和一级过失杀人罪起诉，按成年人程序审理。</li>
-          <li data-i18n-html="justice.05"><b>13岁少年</b>（案发时12岁）：在家庭法院被控谋杀和过失杀人。</li>
-          <li data-i18n-html="justice.06"><b>15岁少女</b>：指控已降为轻罪。</li>
-        </ul>
-        <p class="facts__small" data-i18n="justice.07">以上都是指控。法庭判决之前，被告人依法被推定无罪。本站不公开未成年嫌疑人的任何身份信息。</p>
+      <p class="justice__asof reveal" data-i18n="justice.11">截至 2026年12月10日清晨 · 案件仍在进行中，尚未有最终判决</p>
+      <p class="justice__intro reveal" data-i18n="justice.12">42岁的中国移民厨师梁杰才（Jie Cai “Jacky” Liang）于2026年11月25日感恩节前夜在布鲁克林 Fort Hamilton Parkway 地铁站遇袭，头部遭受严重钝器伤（包括颅骨骨折、脑出血），瘫痪并昏迷，于12月4日去世，死因被认定为头部钝器伤致死（他杀）。下一轮关键庭审安排在12月10日（家庭法院）与12月14日（金斯县最高法院青年部）。</p>
+
+      <div class="case-grid reveal">
+        <div class="facts">
+          <p class="facts__lead" data-i18n="justice.03">三名未成年嫌疑人最新状况</p>
+          <ul>
+            <li data-i18n-html="justice.04"><b>17岁男孩</b>（媒体报道为 Naizaya Gaddist / “N.G.”）：由布鲁克林地区检察官 Eric Gonzalez 办公室起诉。大陪审团已将指控升级为二级谋杀（蓄意谋杀与极端冷漠致死谋杀）、一级过失杀人、袭击等相关罪名。检方按成人起诉，若定罪最高可判25年至终身监禁。他尚未正式答辩，预计12月14日在金斯县最高法院青年部（Kings County Supreme Court, Youth Part）过堂。此前有多起前科（抢劫、袭击老人、持枪等）。</li>
+            <li data-i18n-html="justice.05"><b>现年13岁男孩</b>（案发时12岁，媒体报道为 Christopher Rodriguez）：在家庭法院（Family Court）处理，指控已升级为二级谋杀和一级过失杀人。因案发时未满13岁，纽约州法规定不得按成人起诉，即使认定责任，初始安置最长约18个月少年设施（可每年延长至21岁）。他已作一般否认，12月7日听审后继续羁押（非安全设施），原定12月10日再回家庭法院。此前也有暴力前科。</li>
+            <li data-i18n-html="justice.06"><b>15岁女孩</b>（媒体报道为 Yana Jackson）：同样在家庭法院处理。最初较重指控已降为轻罪（盗窃服务、三级企图袭击、三级恐吓等）。她被认定为主要在列车上参与对峙，而非站台致命殴打。继续羁押，同样原定12月10日再出庭。</li>
+          </ul>
+          <p class="facts__gap" data-i18n="justice.13">布鲁克林检方只直接起诉17岁嫌疑人，较年轻的两名由纽约市法律部（Law Department）在家庭法院作为少年案件处理。17岁可能终身监禁、12岁初始安置最长约18个月的量刑差距，引发公众强烈不满。地区检察官 Gonzalez 本人也公开质疑现行家庭法院法律是否提供了足够问责。</p>
+        </div>
+
+        <figure class="doc-card">
+          <button type="button" class="doc-card__btn" id="openComplaint" aria-label="放大查看纽约市刑事法庭起诉书" data-i18n-aria-label="attr.25">
+            <img src="assets/photos/jacky-complaint.jpg" alt="纽约市刑事法庭金斯县起诉书（2026年12月1日）" data-i18n-alt="attr.26" loading="lazy" />
+            <span class="doc-card__zoom" data-i18n="justice.14">点击放大查看起诉书原文</span>
+          </button>
+          <figcaption class="doc-card__cap" data-i18n="justice.15">纽约市刑事法庭金斯县起诉书（2026年12月1日），记录了警方调取的 D 线与 Stillwell Avenue 监控，以及迈蒙尼德医院关于颅骨骨折、脑出血与瘫痪的医疗诊断。</figcaption>
+        </figure>
       </div>
 
       <blockquote class="pull reveal" data-i18n-html="justice.08">
@@ -159,15 +191,14 @@
       </blockquote>
 
       <div class="prose reveal">
-        <p data-i18n="justice.09">我们不预设结论。</p>
-        <p data-i18n-html="justice.10">但我们要一个完整的答案：<br /><strong>为什么是他？</strong></p>
+        <p data-i18n-html="justice.10">我们要一个完整的答案：<br /><strong>为什么是他？</strong></p>
       </div>
     </section>
 
     <!-- ═════════ 大桥 ═════════ -->
     <section id="bridge" class="bridge">
       <figure class="bleed">
-        <img src="assets/photos/jacky-bridge.jpg" alt="纪念梁杰财的游行队伍走上布鲁克林大桥" data-i18n-alt="attr.04" loading="lazy" />
+        <img src="assets/photos/jacky-bridge.jpg" alt="纪念梁杰才的游行队伍走上布鲁克林大桥" data-i18n-alt="attr.04" loading="lazy" />
         <div class="bleed__shade"></div>
         <figcaption class="bleed__cap">
           <span class="bridge__sign reveal">Justice for Jacky</span>
@@ -178,7 +209,7 @@
 
       <div class="mosaic">
         <figure class="mosaic__a reveal">
-          <img src="assets/photos/jacky-banner.jpg" alt="游行队伍前排举着梁杰财的照片" data-i18n-alt="attr.05" loading="lazy" />
+          <img src="assets/photos/jacky-banner.jpg" alt="游行队伍前排举着梁杰才的照片" data-i18n-alt="attr.05" loading="lazy" />
           <figcaption data-i18n="bridge.03">人们举着他的照片，走在队伍最前面。</figcaption>
         </figure>
         <figure class="mosaic__b reveal">
@@ -201,6 +232,12 @@
         <li data-i18n="bridge.08">世界各地的人为他的母亲和儿子捐款</li>
         <li data-i18n="bridge.09">12月12日，全美各地悼念集会</li>
       </ul>
+
+      <div class="gathering reveal">
+        <p class="gathering__eyebrow" data-i18n="bridge.10">线下悼念 · 伦敦</p>
+        <p class="gathering__title" data-i18n="bridge.11">2026年12月13日（周日） · 伦敦，美国驻英国大使馆前</p>
+        <p class="gathering__sub" data-i18n="bridge.12">一起纪念梁杰才</p>
+      </div>
     </section>
 
     <!-- ═════════ 过渡 ═════════ -->
@@ -308,7 +345,7 @@
         <figcaption data-i18n="numbers.06">FBI 记录的反亚裔仇恨犯罪事件（单一偏见），2019–2025</figcaption>
         <div class="chart__bars" id="chart"><!-- 由 JS 生成 --></div>
         <p class="chart__note" data-i18n-html="numbers.07">
-          数据来自 FBI 仇恨犯罪统计的公开汇总，需要和原始年报逐项核对；2024年的汇总在379到402之间。官方统计只有“亚裔”一个大类，分不出东亚裔；参与上报的执法机构也不完整。<br />
+          数据来自 FBI 仇恨犯罪统计公开汇总（2024年汇总区间为379–402）。官方统计仅设“亚裔”大类，无法细分为东亚裔，且参与上报的执法机构并不完整。<br />
           每一根柱子里，都是一个个具体的人。还有更多的人，从来没有被统计进去。
         </p>
       </figure>
@@ -345,7 +382,6 @@
           <li data-i18n-html="why.12"><span class="chip chip--yellow">有族裔针对证据</span>有种族言论或族裔针对性的证据，但没有以仇恨犯罪起诉</li>
           <li data-i18n-html="why.13"><span class="chip chip--watch">待观察</span>社区广泛悼念，但暂时没有公开证据证明族裔动机；不计入统计，持续跟踪</li>
         </ul>
-        <p data-i18n="why.14">我们把“我们的悼念”和“法律的认定”分开写，是为了让每一个名字都经得起任何人的追问。</p>
       </div>
     </section>
 
@@ -453,11 +489,11 @@
     <div class="footer__cols">
       <div>
         <h4 data-i18n="help.22">关于本站</h4>
-        <p data-i18n="help.23">这是一个非营利的纪念项目，纪念2018–2026年间因为一张亚洲面孔而受伤、失去生命的人。我们不放暴力视频，不突出行凶者，也不把个别人的罪行归咎于任何族群：仇恨不能用仇恨来回答。</p>
+        <p data-i18n="help.23">这是一个非营利的纪念项目，纪念2018–2026年间因为一张亚洲面孔而受伤、失去生命的人。</p>
       </div>
       <div>
         <h4 data-i18n="help.24">来源与核实</h4>
-        <p data-i18n-html="help.25">每一条记录都至少有两个独立来源，并标注认定状态。审理中的案件，嫌疑人依法被推定无罪。资料更新于 <span id="updated"></span>。</p>
+        <p data-i18n-html="help.25">每一条记录均标注来源与司法状态。资料更新于 <span id="updated"></span>。</p>
       </div>
       <div>
         <h4 data-i18n="help.26">致家属</h4>
@@ -466,7 +502,7 @@
     </div>
     <div class="footer__credits">
       <h4 data-i18n="help.28">图片来源</h4>
-      <p data-i18n="help.29">纪实照片均来自 Wikimedia Commons，按各自的知识共享许可使用，未做内容修改（仅缩放和压缩）。首屏站台和白菊是 AI 生成的示意图像。</p>
+      <p data-i18n="help.29">部分纪实照片来自 Wikimedia Commons（按 CC BY / CC BY-SA 许可使用）。</p>
       <ul id="credits"></ul>
     </div>
   </footer>
@@ -487,6 +523,13 @@
         <dt data-i18n="help.31">来源</dt><dd id="modalSources"></dd>
       </dl>
     </article>
+  </div>
+
+  <!-- ═════════ 图片灯箱 ═════════ -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" hidden>
+    <div class="lightbox__backdrop" data-lb-close></div>
+    <button class="lightbox__close" type="button" data-lb-close aria-label="关闭" data-i18n-aria-label="attr.22">×</button>
+    <img class="lightbox__img" id="lightboxImg" src="" alt="" />
   </div>
 
   <script src="js/data.js"></script>
